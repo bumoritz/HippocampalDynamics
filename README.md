@@ -34,3 +34,9 @@ For each master script, specify which modules to run in the `ops` structure and 
 * `Repo2repo_Master.m`: This master script controls further pre-processing of the data in the repository (e.g. re-identifying photostimulation targets).
 * `Analyses_Master.m`: This master script controls all analyses for individual experimental sessions (e.g. behavioural analysis, sequence analysis, response analysis, follower analysis, imprinting analysis)
 * `Summary_Master.m`: This master script loads in the analysis outputs from all experimental sessions and controls dataset-wide analyses. After importing the relevant analysis outputs using Summary_Master.m, the manuscript figures can be recreated using the scripts in the figures folder.
+
+### Revision analyses
+
+* [Figure 3 electrophysiology](analyses/revision/fig3_ephys/README.md) and [LFP preprocessing](analyses/revision/lfp_theta/README.md)
+* [First-odor decoding across learning](analyses/revision/learning_decoding/README.md) (Fig. 4h–k)
+* [First-odor decoding with matched sequence-cell counts](analyses/revision/matched_decoding/README.md) (Extended Data Fig. 3j–m)
